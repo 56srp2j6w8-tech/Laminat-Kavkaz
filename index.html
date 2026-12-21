@@ -218,7 +218,10 @@
     @media (max-width: 760px) {
       .wrap { width: min(100% - 34px, 1200px); }
       .nav { min-height: 68px; }
-      .nav-links, .header-actions .nav-cta { display: none; }
+      .nav-links { display: none; }
+      .header-actions .nav-cta { display: inline-flex; padding: 10px 11px; font-size: 11px; white-space: nowrap; }
+      .brand { gap: 0; }
+      .brand > span:last-child { display: none; }
       .menu-toggle { display: flex; }
       .mobile-menu { position: absolute; top: 68px; left: 0; right: 0; display: flex; flex-direction: column; gap: 0; padding: 8px 17px 15px; background: #111; border-bottom: 1px solid rgba(255,255,255,.12); transform: translateY(-12px); opacity: 0; visibility: hidden; transition: opacity .28s ease, transform .35s var(--ease), visibility .28s ease; }
       .mobile-menu.open { opacity: 1; visibility: visible; transform: translateY(0); }
